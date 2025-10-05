@@ -23,21 +23,3 @@ function App() {
 }
 
 export default App;
-
-// -----------------------------
-
-// import { WagmiConfig } from 'wagmi';
-// import { RainbowKitProvider } from '@rainbow-me/rainbowkit';
-// import { wagmiClient, chains } from './wagmiConfig'; // Adjust the import path as needed
-
-// function App() {
-//   return (
-//     <WagmiConfig client={wagmiClient}>
-//       <RainbowKitProvider chains={chains}>
-//         {/* Your app components */}
-//       </RainbowKitProvider>
-//     </WagmiConfig>
-//   );
-// }
-
-// export default App;
